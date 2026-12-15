@@ -1,0 +1,7 @@
+Detrás de la iglesia se encuentra un pequeño cementerio de planta cuadrada, rodeado por una verja de hierro forjado y una puerta oxidada. En su interior, numerosas lápidas se apiñan unas junto a otras, envueltas constantemente por la niebla. Sobre ellas todavía pueden leerse los nombres de las personas que encontraron allí su último descanso.
+
+Durante el día, el lugar parece tranquilo y silencioso. No obstante, esa calma es engañosa. Cada noche, cuando llega la medianoche, el cementerio se convierte en el punto de partida de un fenómeno sobrenatural conocido como la Marcha de los Muertos.
+
+Una sobrecogedora luz verdosa comienza a iluminar las tumbas. De ella emerge una procesión de figuras espectrales: antiguos aventureros de distintas procedencias y épocas, armados con espadas, arcos y hachas, acompañados por magos ataviados con vestimentas arcaicas. No son los espíritus de quienes descansan bajo las lápidas, sino los de aquellos que murieron intentando destruir a Strahd.
+
+La procesión abandona el cementerio y toma el Viejo Camino de Svalich en dirección al Castillo Ravenloft. Sus integrantes no prestan atención a los vivos, no hablan ni pueden ser dañados o detenidos. Cada noche repiten su marcha y cada noche fracasan en su propósito.

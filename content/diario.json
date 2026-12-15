@@ -29,6 +29,12 @@
                     "numero": 3,
                     "titulo": "Ida y regreso a Barovia",
                     "archivo": "content/diario/sesion-3.md"
+                },
+                {
+                    "id": "sesion-4",
+                    "numero": 4,
+                    "titulo": "Los muertos no descansan",
+                    "archivo": "content/diario/sesion-3.md"
                 }
             ]
         }

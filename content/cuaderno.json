@@ -6,6 +6,20 @@
             "tipo": "Rumor",
             "estado": "Pendiente",
             "archivo": "content/cuaderno/pasteles.md"
+        },
+        {
+            "id": "cascarones-vacios",
+            "titulo": "Los cascarones vacíos",
+            "tipo": "Rumor",
+            "estado": "Conocimiento general",
+            "archivo": "content/cuaderno/cascarones.md"
+        },
+        {
+            "id": "marcha-muertos",
+            "titulo": "La Marcha de los Muertos",
+            "tipo": "Rumor",
+            "estado": "Conocimiento general",
+            "archivo": "content/cuaderno/marcha.md"
         }
     ]
 }

@@ -12,12 +12,10 @@ No parece comprender dónde está.
 
 Tampoco parece especialmente preocupada.
 
-Probablemente sea la criatura que menos merecía acabar atrapada en una tierra maldita, perseguida por criaturas sobrenaturales y gobernada por un vampiro ancestral.
+Probablemente sea la criatura que menos merecía acabar atrapada en una tierra maldita, perseguida por criaturas sobrenaturales.
 
 No ha hecho nada para merecerlo.
 
-Simplemente estaba allí.
-
-Y ahora está en Barovia.
+Simplemente estaba allí, y ahora está en Barovia.
 
 Estado actual: aparentemente viva, aparentemente tranquila y aparentemente ajena a la magnitud del problema en el que se encuentra.

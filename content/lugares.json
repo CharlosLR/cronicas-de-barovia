@@ -27,6 +27,20 @@
                     "tipo": "Residencia",
                     "imagen": "assets/images/residencia-iorghu.jpg",
                     "archivo": "content/lugares/residencia-iorghu.md"
+                },
+                {
+                    "id": "iglesia-de-barovia",
+                    "nombre": "Iglesia de la Villa de Barovia",
+                    "tipo": "Lugar de culto - Dedicada al Señor de la Mañana",
+                    "imagen": "assets/images/iglesia-barovia.png",
+                    "archivo": "content/lugares/iglesia-barovia.md"
+                },
+                {
+                    "id": "cementerio-de-barovia",
+                    "nombre": "Cementerio de la Villa de Barovia",
+                    "tipo": "Lugar de enterramiento - Junto a la iglesia",
+                    "imagen": "assets/images/cementerio-barovia.png",
+                    "archivo": "content/lugares/cementerio-barovia.md"
                 }
             ]
         }

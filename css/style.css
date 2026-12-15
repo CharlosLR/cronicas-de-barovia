@@ -703,7 +703,8 @@ body {
        ==================================== */
 
     .brand-image {
-        height: 150px;
+        height: auto;
+        overflow: hidden;
     }
 
 

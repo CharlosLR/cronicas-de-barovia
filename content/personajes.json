@@ -102,9 +102,30 @@
                 {
                     "id": "ismark",
                     "nombre": "Ismark Kolyanovich",
-                    "tipo": "Aldeano / Hijo del Burgomaestre",
+                    "tipo": "Hijo del Burgomaestre",
                     "imagen": "assets/images/ismark.png",
                     "archivo": "content/personajes/ismark.md"
+                },
+                {
+                    "id": "ireena",
+                    "nombre": "Ireena Kolyana",
+                    "tipo": "Hija adoptiva del burgomaestre de Barovia",
+                    "imagen": "assets/images/ireena.png",
+                    "archivo": "content/personajes/ireena.md"
+                },
+                {
+                    "id": "donavich",
+                    "nombre": "Padre Donavich",
+                    "tipo": "Sacerdote de la villa de Barovia",
+                    "imagen": "assets/images/donavich.png",
+                    "archivo": "content/personajes/donavich.md"
+                },
+                {
+                    "id": "doru",
+                    "nombre": "Doru",
+                    "tipo": "Humano (anteriormente) / Engendro vampírico",
+                    "imagen": "assets/images/doru.png",
+                    "archivo": "content/personajes/doru.md"
                 }
             ]
         }
@@ -114,8 +135,8 @@
         {
             "id": "strahd",
             "nombre": "Strahd von Zarovich",
-            "tipo": "??",
-            "imagen": "",
+            "tipo": "Señor de Barovia",
+            "imagen": "assets/images/strahd.png",
             "archivo": "content/personajes/strahd.md"
         }
     ]

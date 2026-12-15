@@ -1,0 +1,7 @@
+Situada sobre una pequeña elevación, junto a las raíces de la montaña sobre la que se alza el Castillo Ravenloft, la iglesia es un edificio antiguo de piedra gris y madera. Aunque parece haber resistido durante siglos los ataques del mal, su estado actual es deplorable. Las paredes y estructuras muestran un deterioro considerable, y el campanario, situado en la parte trasera, apenas parece capaz de sostenerse. Una tenue luz se filtra a través del tejado de pizarra.
+
+Las puertas principales, de madera pesada, están cubiertas de marcas de garras y quemaduras. El interior tampoco ha escapado al abandono. La sala de culto presenta un suelo cubierto de desperdicios y un fuerte olor a humedad. La capilla está llena de bancos volcados y rotos, mientras numerosas velas y candelabros iluminan sus rincones en un intento de mantener alejadas las sombras. Tras el altar, marcado también por arañazos, suele encontrarse el sacerdote de la villa, el padre Donavich.
+
+Bajo el suelo de la capilla se encuentra un sótano de muros de piedra toscamente labrada, suelo de tierra y arcilla húmedas y columnas de madera parcialmente podridas. Allí permanecía encerrado Doru, el hijo del sacerdote, convertido en un engendro vampírico.
+
+La iglesia continúa siendo el hogar de Donavich, aunque los habitantes de la villa suelen evitarla. Su deterioro y los sucesos relacionados con el sótano han convertido este lugar de culto en un espacio marcado por la desesperación.
